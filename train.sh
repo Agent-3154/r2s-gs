@@ -4,4 +4,4 @@ ns-train splatfacto \
     --pipeline.model.rasterize-mode=antialiased \
     --pipeline.model.camera-optimizer.mode=SO3xR3 \
     --pipeline.model.use-bilateral-grid=True \
-    --data data/bridge
+    --data data/backpack
